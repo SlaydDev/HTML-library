@@ -14,14 +14,11 @@ Whether you want custom cursors, animated text, cover pages, or small games, you
   - Custom cursors
   - Body text animations
   - Cover/landing pages
+  - Navigation and layout
   - More coming soon...
 
-- **Fun**  
-  Small and fun snippets to add extra flair.  
-  Includes:
-  - Simple games
-  - Interactive elements
-  - Other creative experiments
+- **Fun** *(planned)*
+  Placeholder for future playful snippets like mini-games and experiments.
 
 ---
 
@@ -35,14 +32,21 @@ Whether you want custom cursors, animated text, cover pages, or small games, you
 
 ---
 
+
+## 🗺️ Suggested Additions
+If you want ideas for what to build next, check:
+- [`ADDITIONS_ROADMAP.md`](./ADDITIONS_ROADMAP.md)
+
+---
+
 ## ⚠️ Important Notice
-Please **do not remove the credits** from the HTML files.  
+Please **do not remove the credits** from the HTML files.
 Every snippet includes attribution to the original creator. Respecting credits helps keep this library free and open for everyone.
 
 ---
 
 ## ✨ Credits
-Designed and maintained by [Slayd Dev](https://github.com/slayddev).  
+Designed and maintained by [Slayd Dev](https://github.com/slayddev).
 Contributions are welcome — feel free to submit a pull request if you’d like to add new snippets!
 
 ---
