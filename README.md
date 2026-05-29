@@ -1,48 +1,60 @@
-# HTML Snippets Library
+![Slayd Development Shutdown](https://img.shields.io/badge/Slayd%20Development%20Has%20Been%20Shutdown-%20Migrated%20to%20CaptainEXE%20Studios-red?style=for-the-badge)
 
-A collection of ready-to-use **HTML snippets** to help you build websites quickly.  
-This repository is organized into folders with different categories such as **website elements**, **fun extras**, and more.  
-Whether you want custom cursors, animated text, cover pages, or small games, you’ll find snippets here to enhance your site.
+# 🌐 HTML Snippets Library
+
+A collection of ready-to-use **HTML snippets** designed to speed up web development and provide reusable UI components.
+
+This repository is organized into categories covering interface elements, interactive features, and experimental UI ideas that can be dropped directly into projects and customized as needed.
 
 ---
 
 ## 📂 Repository Structure
 
-- **Website Elements**  
-  Useful building blocks for your website.  
-  Includes:
-  - Custom cursors
-  - Body text animations
-  - Cover/landing pages
-  - More coming soon...
+### Website Elements
 
-- **Fun**  
-  Small and fun snippets to add extra flair.  
-  Includes:
-  - Simple games
-  - Interactive elements
-  - Other creative experiments
+Core building blocks for websites, including:
+
+* Custom cursors
+* Text animations
+* Landing / cover pages
+* UI layout components
+* Additional reusable web elements
+
+---
+
+### Fun
+
+Creative and experimental snippets for interactive experiences, including:
+
+* Simple browser games
+* Interactive UI experiments
+* Visual effects
+* Small creative demos
 
 ---
 
 ## 🚀 How to Use
-1. Browse the folders in this repo.  
-2. Open a snippet file you like.  
-3. Copy the HTML code into your own project.  
-4. Customize styles and content as needed.  
 
-💡 These snippets are meant to be modular, so you can pick and choose what you need.
+1. Browse the repository folders
+2. Open the desired snippet file
+3. Copy the HTML code into your project
+4. Modify styles and content to fit your design
+
+These snippets are designed to be modular, allowing easy integration into any website or project.
 
 ---
 
 ## ⚠️ Important Notice
-Please **do not remove the credits** from the HTML files.  
-Every snippet includes attribution to the original creator. Respecting credits helps keep this library free and open for everyone.
+
+Please retain credits where included in snippet files.
+
+These credits acknowledge contributors and help maintain the open nature of the library.
 
 ---
 
 ## ✨ Credits
-Designed and maintained by [Slayd Dev](https://github.com/slayddev).  
-Contributions are welcome — feel free to submit a pull request if you’d like to add new snippets!
 
----
+Designed and maintained by **CaptainEXE**
+GitHub: https://github.com/itscaptainexe
+
+Contributions and improvements are welcome through pull requests.
